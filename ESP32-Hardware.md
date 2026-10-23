@@ -1,0 +1,1 @@
+This page will cover the ESP32 on-board hardware part of this project. The initial project details are here: [https://jimroal.blogspot.com/2026/10/husqvarna-701-can-touch-display.html](https://jimroal.blogspot.com/2026/10/husqvarna-701-can-touch-display.html). This describes the hardware and wiring. 

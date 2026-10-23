@@ -1,0 +1,1 @@
+This is the main wiki page for the Android application that reads the BLE data from the ESP32 on-board hardware and creates a remote display. The BLE data is sent at 20Hz. This Android application finds and reads this data to update the UI on the Android device.

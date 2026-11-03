@@ -43,18 +43,18 @@ Start the first time by creating a local clone. You will now have all the projec
 
 If you push using Git, you will need to follow these steps:
 
- . Pull the latest changes using Git
- . Update your project using the update function in Git
- . Open the project in and make your changes
- . Save your changes
- . Commit changes using Git
- . Push your changes back to the server using Git.
+ - Pull the latest changes using Git
+ - Update your project using the update function in Git
+ - Open the project in and make your changes
+ - Save your changes
+ - Commit changes using Git
+ - Push your changes back to the server using Git.
 
 Alternatively you can:
 
- . Download the latest strings.xml file.
- . Change all the strings to the language of choice.
- . Attach the new strings.xml file to the issue to complete the translations.
+ - Download the latest strings.xml file.
+ - Change all the strings to the language of choice.
+ - Attach the new strings.xml file to the issue to complete the translations.
 
 # Can you help with translations? 
 

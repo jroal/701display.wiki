@@ -134,8 +134,10 @@ Alternatively you can:
  . Change all the strings to the language of choice.
  . Attach the new strings.xml file to the issue to complete the translations.
 
-= Can you help with translations? 
+# Can you help with translations? 
+
 If you would like to add a language to this app please post an issue in the issues list. We work the issues in that list to create a release. This can go very quickly by:
+
  # Download the latest strings.xml file.
  # Change all the strings to the language of choice.
  # Attach the new strings.xml file to the issue to complete the translations.

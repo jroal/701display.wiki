@@ -64,7 +64,7 @@ If you would like to add a language to this app please post an issue in the issu
  - Change all the strings to the language of choice.
  - Attach the new strings.xml file to the issue to complete the translations.
 
-# Running translations too to sync with Flutter
+# Running translations to sync with Flutter
 
 All UI strings now live in res/values/strings.xml, including the app label, the overlay notification and every Flutter screen string. English is the default.
 
@@ -73,8 +73,10 @@ How it works: Flutter code can't read Android's strings.xml directly. So [tool/g
 Adding a language:
 
 Create res/values-fr/strings.xml for French, or res/values-pt-rBR/strings.xml for Brazilian Portuguese. These are Android's usual folder names for [ISO 639-1 plus optional ISO 3166-1 regional codes](https://www.loc.gov/standards/iso639-2/php/code_list.php).
-Copy the English file and translate the text.
-Run dart run tool/gen_l10n.dart from APK/mobile_701.
+
+- Copy the English file and translate the text.
+- Run dart run tool/gen_l10n.dart from APK/mobile_701.
+
 Conventions in strings.xml:
 
 Strings use Android's positional format (%1$s, %2$d, %%).

@@ -2,7 +2,7 @@
 
 Secondary display and virtual fuel computer for the Husqvarna 701 Enduro (Euro 5). It reads the motorcycle's CAN bus through the OBD port and shows fuel, range, economy, gear, RPM, coolant temperature, ABS mode and side-stand state.
 
-> **Safety:** This is an experimental secondary display. It does not replace the factory dash or fuel warning light. Never operate or adjust it while riding. See the disclaimer in [README.md](README.md).
+> **Safety:** This is an experimental secondary display. It does not replace the factory dash or fuel warning light. Never operate or adjust it while riding. See the disclaimer in [README.md](README.md) and below.
 
 ## Contents
 
@@ -51,7 +51,7 @@ Display version (for development)
 
 | Item | Link |
 |---|---|
-| Waveshare ESP32-S3 4.3 Display | [https://www.amazon.com/dp/B0DD6VLH1Y[(https://www.amazon.com/dp/B0DD6VLH1Y) |
+| Waveshare ESP32-S3 4.3 Display | [https://www.amazon.com/dp/B0DD6VLH1Y](https://www.amazon.com/dp/B0DD6VLH1Y) |
 | Sumitomo HM 090 OBD Connector set | [https://www.amazon.com/dp/B0FCLJP2ZY](https://www.amazon.com/dp/B0FCLJP2ZY) |
 | Shielded, double twisted pair wiring | [https://www.amazon.com/dp/B0FHPGN8M7](https://www.amazon.com/dp/B0FHPGN8M7) |
 | CR927 battery | [https://www.amazon.com/dp/B0DDSW4SF7](https://www.amazon.com/dp/B0DDSW4SF7) |
